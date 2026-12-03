@@ -1,4 +1,4 @@
-# Cahier des charges — Kolekta
+# Cahier des charges - Kolekta
 
 *Document de cadrage projet. Rédigé comme il le serait pour un commanditaire
 réel : c'est la référence stable à laquelle on revient si on doute du
@@ -17,7 +17,7 @@ fragmenté : marchés, intermédiaires multiples, pas de garantie de régularit�
 ni de traçabilité.
 
 ### 1.2 Porteur de projet
-Kolekta — société de distribution qui se positionne comme **intermédiaire
+Kolekta - société de distribution qui se positionne comme **intermédiaire
 logistique intégré** entre les agriculteurs (fournisseurs) et les
 professionnels/particuliers (clients).
 
@@ -27,12 +27,12 @@ acheteurs. Kolekta :
 1. **Collecte** les produits chez les agriculteurs (fournisseurs), via un
    employé interne dédié (le "collecteur"), qui vérifie aussi la qualité
    sur place.
-2. **Ne stocke pas longtemps** — les produits étant frais, le principe est
+2. **Ne stocke pas longtemps** - les produits étant frais, le principe est
    un cycle court plutôt qu'un entrepôt permanent.
 3. **Reçoit les commandes** des clients (hôtels, restaurants, particuliers),
    y compris sous forme d'**abonnement** (jour de livraison fixe, contenu du
    panier modifiable à chaque occurrence).
-4. **Externalise la livraison** à un prestataire tiers — Kolekta ne possède
+4. **Externalise la livraison** à un prestataire tiers - Kolekta ne possède
    pas de camions de livraison, ne gère ni carburant ni chauffeurs pour
    cette partie.
 5. **Gère les paiements** dans plusieurs sens : ce qu'elle doit aux
@@ -45,7 +45,7 @@ moyen de transport ou un véhicule Kolekta léger). La livraison
 proprement dite est un maillon externe.
 
 #### Règles opérationnelles clés
-- **Déclenchement de la collecte** : mixte — principalement une commande
+- **Déclenchement de la collecte** : mixte - principalement une commande
   client confirmée, plus une marge de collecte anticipée pour les produits
   à forte rotation, décidée par une règle métier simple (v1) plutôt qu'un
   vrai système prédictif (réservé à une v2, une fois qu'il y a un
@@ -54,7 +54,7 @@ proprement dite est un maillon externe.
   Antsirabe = délai indicatif de 2 jours, variable selon la distance. Une
   commande passée hors cycle attend la prochaine collecte planifiée puis
   est livrée dès que possible.
-- **Point de rendez-vous** : pas de passage par un dépôt intermédiaire — le
+- **Point de rendez-vous** : pas de passage par un dépôt intermédiaire - le
   collecteur et le prestataire de livraison se synchronisent en cours de
   tournée pour le transfert direct des produits.
 - **Conditions de paiement** : particuliers = règlement simple, sans
@@ -105,20 +105,20 @@ proprement dite est un maillon externe.
 
 ### 3.2 Hors périmètre (explicitement exclu, à ne pas construire)
 - Paiement en ligne intégré (carte bancaire, mobile money en direct dans
-  l'app) — l'argent circule hors de l'app (espèces, mobile money) ; l'app
+  l'app) - l'argent circule hors de l'app (espèces, mobile money) ; l'app
   enregistre le paiement, la référence de transaction et sa vérification
 - Application mobile native pour le collecteur (web responsive en mode
   hors-ligne pour cette version)
 - Gestion multi-entrepôt / multi-ville (un seul site de stockage supposé)
 - Marketplace ouverte à d'autres distributeurs
 - Accès délégué multi-utilisateur pour un compte B2B (un seul compte par
-  établissement en v1 — décidé en phase backlog)
+  établissement en v1 - décidé en phase backlog)
 
 ---
 
 ## 4. Utilisateurs et rôles
 
-*(Détaillé en personas dans une phase dédiée — ici, juste la liste des
+*(Détaillé en personas dans une phase dédiée - ici, juste la liste des
 acteurs et ce qu'ils attendent du système en une phrase.)*
 
 | Rôle | Ce qu'il attend du système |
@@ -127,10 +127,10 @@ acteurs et ce qu'ils attendent du système en une phrase.)*
 | Gérant | Pilotage opérationnel : commandes, collecte, paiements, stats |
 | RH | Gestion des employés, tâches, historique |
 | Collecteur (interne) | Sa tournée de collecte du jour, les commandes à couvrir, le point de rendez-vous avec le prestataire de livraison |
-| Prestataire de livraison (externe) | *Pas d'accès système en v1* — coordination par téléphone et SMS ; suivi de son paiement et des espèces qu'il détient dans le module Paiements |
+| Prestataire de livraison (externe) | *Pas d'accès système en v1* - coordination par téléphone et SMS ; suivi de son paiement et des espèces qu'il détient dans le module Paiements |
 | Client hôtel/resto | Commande récurrente ou abonnement, gros volumes, historique, facturation |
 | Client particulier | Commande simple ou abonnement, suivi livraison |
-| Fournisseur (agriculteur) | *Pas d'accès système dans cette version* — ses dispos sont saisies par le collecteur lors de la collecte |
+| Fournisseur (agriculteur) | *Pas d'accès système dans cette version* - ses dispos sont saisies par le collecteur lors de la collecte |
 
 ---
 
@@ -162,7 +162,7 @@ version).*
 | Administration | Paramètres de l'application (plafond de remise, barème, seuils, délais, numéros mobile money de Kolekta) | Must |
 | Commandes | Rapprochement commande/livraison à réception, signalement d'écart | Should |
 | Collecte | Règle simple de collecte anticipée (volume additionnel sur produits à forte rotation) | Should |
-| Collecte | Prévision prédictive réelle (historique, ML) | Won't (v1) — prévu v2 |
+| Collecte | Prévision prédictive réelle (historique, ML) | Won't (v1) - prévu v2 |
 | Collecte | CRUD véhicules de collecte, assignation collecteur | Must |
 | Paiements | Paiement commande (client → Kolekta) | Must |
 | Paiements | Modes de paiement : espèces et mobile money (le client communique la référence de transaction (il la saisit lui-même ou la donne à un employé qui la saisit pour lui), le Gérant la vérifie avant de valider ; vaut aussi pour les recharges de voucher ; aucun paiement n'est exécuté dans l'app) | Must |
@@ -201,12 +201,12 @@ version).*
   d'infrastructure propriétaire)
 - Nécessite l'intégration d'une passerelle SMS tierce pour le SMS au
   prestataire (indispensable en v1) et la notification de livraison (ex :
-  agrégateur type Twilio, ou opérateur local) — dépendance externe à
+  agrégateur type Twilio, ou opérateur local) - dépendance externe à
   documenter et à tester séparément
 
 ### 6.2 Organisationnelles
 - Projet mené en solo (toi) avec Claude Code comme "développeur"
-  d'exécution — donc chaque lot de travail doit être cadré assez
+  d'exécution - donc chaque lot de travail doit être cadré assez
   précisément pour être confié tel quel
 - Pas de budget/délai contractuel réel (projet portfolio), mais on se fixe
   des jalons pour s'entraîner à en tenir
@@ -216,7 +216,7 @@ version).*
 ## 7. Livrables attendus
 
 1. Brand kit (logo, palette, typographie)
-2. Cahier des charges — ce document
+2. Cahier des charges - ce document
 3. Personas
 4. Backlog de user stories priorisées
 5. Cartographie écrans → actions → user stories → endpoints API

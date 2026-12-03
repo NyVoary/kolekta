@@ -1,4 +1,4 @@
-# Kolekta — guide pour Claude Code
+# Kolekta - guide pour Claude Code
 
 Lis ce fichier au début de chaque session. Il résume le projet, les décisions déjà prises
 et les règles de travail. En cas de doute sur le périmètre, `docs/` fait foi.

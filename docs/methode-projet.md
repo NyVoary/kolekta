@@ -1,13 +1,13 @@
-# Méthode projet — Template avant / pendant / après
+# Méthode projet - Template avant / pendant / après
 
 *Template générique de gestion de projet, réutilisable pour n'importe quel
-projet futur — pas spécifique à un projet en particulier. Les exemples
+projet futur - pas spécifique à un projet en particulier. Les exemples
 concrets viennent du projet Kolekta, mais uniquement pour illustrer
 comment remplir le template ; le template lui-même est neutre.*
 
 ---
 
-## A. AVANT DE CODER — Discovery & Design
+## A. AVANT DE CODER - Discovery & Design
 
 Checklist dans l'ordre, chaque étape dépend de la précédente.
 
@@ -30,12 +30,12 @@ descend d'aucune story, soit il ne sert à rien, soit une story manque.
 
 ## B. LE TEMPLATE PAR FONCTIONNALITÉ (à remplir pour chaque ticket)
 
-C'est ici que le triptyque **écran / base / métier** intervient — une
+C'est ici que le triptyque **écran / base / métier** intervient - une
 fonctionnalité n'est complète que quand les trois couches existent et se
 parlent.
 
 ```
-### Ticket — [Nom de la fonctionnalité]
+### Ticket - [Nom de la fonctionnalité]
 
 User story liée : US-XXX
 Epic : [nom de l'epic]
@@ -79,11 +79,11 @@ DEFINITION OF DONE (reprend les critères Given/When/Then de la story)
 
 ### Exemple rempli, pour illustration (issu du projet Kolekta)
 
-*Ceci n'est pas une partie du template — c'est un exemple de remplissage,
+*Ceci n'est pas une partie du template - c'est un exemple de remplissage,
 pour montrer à quoi ça ressemble une fois complété sur un cas réel.*
 
 ```
-### Ticket — Gestion des catégories de produits
+### Ticket - Gestion des catégories de produits
 
 User story liée : (à créer dans l'epic Catalogue)
 Epic : Catalogue
@@ -114,21 +114,21 @@ Priorité : Must
 
 ---
 
-## C. PENDANT LE CODE — Discipline à tenir
+## C. PENDANT LE CODE - Discipline à tenir
 
 - **Un ticket = une story ou un petit lot cohérent**, jamais un epic entier
   d'un coup
-- **Relire chaque diff** avant de l'accepter — jamais valider un lot sans
+- **Relire chaque diff** avant de l'accepter - jamais valider un lot sans
   l'avoir compris
 - **Tester manuellement le critère d'acceptation** (Given/When/Then) avant
   de considérer une story faite
 - **Commits atomiques**, message clair et descriptif du changement réel
-- **Ne jamais casser l'existant** — un module qui marchait doit encore
+- **Ne jamais casser l'existant** - un module qui marchait doit encore
   marcher après le lot suivant
 - **Backlog vivant** : cocher ce qui est fait, ajouter ce qu'on découvre
   en cours de route (une règle découverte pendant la cartographie
   devient une story ou un critère ajouté)
-- **Petites démos régulières**, même seul — ouvrir l'app, vérifier que ça
+- **Petites démos régulières**, même seul - ouvrir l'app, vérifier que ça
   correspond vraiment à l'intention, pas juste "ça compile"
 
 ---
@@ -139,6 +139,6 @@ Priorité : Must
 |---|---|
 | **Recette** | Vérifier chaque module contre les critères de recette du CDC (section 8), pas juste "ça a l'air de marcher" |
 | **Déploiement** | Backend et frontend déployés selon les contraintes techniques définies dans le CDC du projet (conteneurisation, service cloud, environnement de démo local reproductible) |
-| **Documentation** | README à jour, captures d'écran, éventuellement une courte démo — ce qui rend le projet présentable en portfolio |
-| **Rétro** | Qu'est-ce qui a bien marché dans la méthode, qu'est-ce qu'on changerait — même en solo, ce réflexe vaut la peine |
+| **Documentation** | README à jour, captures d'écran, éventuellement une courte démo - ce qui rend le projet présentable en portfolio |
+| **Rétro** | Qu'est-ce qui a bien marché dans la méthode, qu'est-ce qu'on changerait - même en solo, ce réflexe vaut la peine |
 | **Roadmap v2** | Tout ce qui a été mis en `Won't` ou `Could` non fait devient la base d'une v2 documentée, pas une case oubliée |
